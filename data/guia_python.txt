@@ -1,0 +1,70 @@
+# Guía de Python — CodeAI Pro
+
+## Convenciones de estilo (PEP 8)
+
+Usa 4 espacios por nivel de sangría, nunca tabuladores mezclados con
+espacios. Nombres de variables y funciones en snake_case, clases en
+PascalCase y constantes en MAYUSCULAS. Líneas de máximo 79 a 99
+caracteres. Usa type hints en las funciones, por ejemplo
+def sumar(a: int, b: int) -> int. Herramientas recomendadas: black para
+formatear y ruff para revisar el estilo.
+
+## Entornos virtuales e instalación de paquetes
+
+Crea un entorno virtual por proyecto con python -m venv .venv y actívalo
+con .venv\Scripts\activate en Windows o source .venv/bin/activate en Linux
+y Mac. Instala paquetes con pip install nombre y guarda las dependencias en
+requirements.txt con pip freeze > requirements.txt. El error
+ModuleNotFoundError casi siempre significa que el paquete no está instalado
+en el entorno activo.
+
+## Error IndexError: list index out of range
+
+Aparece cuando intentas leer una posición que no existe en una lista. Por
+ejemplo, una lista de 3 elementos solo tiene los índices 0, 1 y 2. Para
+evitarlo revisa la longitud con len(lista) antes de acceder, recorre la
+lista con for elemento in lista en vez de usar índices, o usa
+enumerate(lista) si necesitas el índice y el valor.
+
+## Error KeyError
+
+Aparece al pedir una clave que no existe en un diccionario. Usa
+diccionario.get("clave", valor_por_defecto) o revisa antes con
+if "clave" in diccionario.
+
+## Error TypeError y NameError
+
+TypeError aparece al combinar tipos incompatibles, por ejemplo sumar un
+texto y un número ("Edad: " + 20). Convierte con str(), int() o usa
+f-strings: f"Edad: {edad}". NameError significa que usas una variable o
+función que no está definida: revisa que esté escrita igual (Python
+distingue mayúsculas) y que se defina antes de usarse.
+
+## Error IndentationError
+
+Aparece cuando la sangría no es consistente. Revisa que todos los bloques
+(if, for, def, class) usen 4 espacios y que no mezcles tabuladores.
+
+## Manejo de errores con try y except
+
+Captura solo las excepciones que esperas, por ejemplo except ValueError,
+nunca un except vacío que oculte todos los errores. Usa finally o with
+para cerrar archivos y conexiones. Ejemplo: with open("datos.txt",
+encoding="utf-8") as f: contenido = f.read().
+
+## Async y await en Python
+
+async def define una corrutina, una función que puede pausarse mientras
+espera algo lento como una petición de red. await pausa la corrutina hasta
+que el resultado está listo y deja que otras tareas avancen mientras tanto.
+asyncio.run(main()) arranca el programa y asyncio.gather ejecuta varias
+corrutinas al mismo tiempo. Sirve para tareas de entrada y salida (red,
+archivos), no para cálculos pesados de CPU.
+
+## FastAPI básico
+
+FastAPI crea APIs en Python. Se instala con pip install fastapi uvicorn.
+Un endpoint GET se declara con @app.get("/ruta") y uno POST con
+@app.post("/ruta"); los datos del cuerpo se validan con modelos de
+Pydantic (class Item(BaseModel)). Se ejecuta con uvicorn main:app --reload
+y la documentación interactiva queda en /docs.

@@ -1,0 +1,57 @@
+# Guía de desarrollo web — CodeAI Pro
+
+## HTML5 semántico
+
+Usa etiquetas con significado: header, nav, main, section, article, aside
+y footer en lugar de puros div. Cada página debe tener un solo h1, el
+atributo lang en la etiqueta html (lang="es"), meta charset="utf-8" y la
+meta viewport para celulares. Las imágenes necesitan texto alternativo en
+el atributo alt.
+
+## Diseño responsivo para celulares
+
+Para que una página se vea bien en celular agrega
+meta name="viewport" content="width=device-width, initial-scale=1", usa
+unidades relativas (rem, %, vw) y media queries como
+@media (max-width: 768px) para cambiar el diseño en pantallas chicas.
+Diseña primero para móvil (mobile first) y amplía para escritorio.
+
+## Flexbox o Grid en CSS
+
+Flexbox acomoda elementos en una sola dirección, una fila o una columna:
+ideal para barras de navegación, botones alineados o centrar un elemento
+(display: flex; justify-content: center; align-items: center). Grid
+acomoda en dos dimensiones, filas y columnas a la vez: ideal para el
+diseño general de la página o galerías
+(display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem).
+
+## Modo oscuro en CSS
+
+Define los colores con variables CSS (--fondo, --texto) y cámbialos con
+@media (prefers-color-scheme: dark) para respetar la preferencia del
+sistema, o con una clase .dark en el body que se activa con un botón y
+JavaScript.
+
+## JavaScript moderno (ES6+)
+
+Usa const por defecto y let si el valor cambia; evita var. Funciones
+flecha: const doble = (n) => n * 2. Plantillas de texto con comillas
+invertidas: `Hola ${nombre}`. Desestructuración: const { nombre, edad } =
+usuario. Para listas usa map, filter y reduce en lugar de ciclos manuales
+cuando sea más claro.
+
+## Fetch y async/await en JavaScript
+
+fetch pide datos a una API y devuelve una promesa. Con async y await el
+código se lee de arriba abajo: const resp = await fetch(url); const datos =
+await resp.json();. Revisa siempre resp.ok y envuelve la llamada en
+try/catch para manejar errores de red.
+
+## Errores comunes en JavaScript
+
+TypeError: undefined is not a function o Cannot read properties of
+undefined: la variable u objeto no tiene el valor que esperas; revisa con
+console.log de dónde viene. Uncaught ReferenceError: la variable no está
+declarada. Error de CORS: el servidor de la API no permite peticiones
+desde tu dominio; se corrige en el servidor agregando el encabezado
+Access-Control-Allow-Origin, no en el navegador.

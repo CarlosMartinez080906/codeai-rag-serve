@@ -1,0 +1,46 @@
+# Información general — CodeAI Pro, asistente de programación
+
+## Qué es CodeAI Pro
+
+CodeAI Pro es un asistente virtual de programación. Ayuda a generar código,
+depurar y corregir errores, explicar conceptos paso a paso y optimizar o
+refactorizar código. Atiende en español por WhatsApp y por la página web de
+chat. Lenguajes que cubre: Python, JavaScript, TypeScript, HTML, CSS, SQL,
+Java, C y C++.
+
+## Modos de trabajo
+
+Generar código: entrega código completo, limpio y listo para copiar.
+Depurar: encuentra la causa raíz de un error y entrega el código corregido.
+Explicar: explica un código o concepto paso a paso con ejemplos sencillos.
+Optimizar: mejora rendimiento, legibilidad, seguridad y buenas prácticas.
+En WhatsApp el modo se cambia escribiendo MODO GENERAR, MODO DEPURAR,
+MODO EXPLICAR o MODO OPTIMIZAR.
+
+## Asesorías con tutores humanos
+
+Además del asistente, CodeAI Pro ofrece asesorías en línea por
+videollamada con tutores humanos. Una asesoría individual de 60 minutos
+cuesta $250 MXN. El paquete de 4 asesorías cuesta $850 MXN. La revisión de
+proyecto (el tutor revisa tu repositorio y te entrega comentarios por
+escrito) cuesta $400 MXN. La primera asesoría de 30 minutos es gratis para
+estudiantes con credencial vigente.
+
+## Horario de asesorías
+
+Las asesorías se dan de lunes a viernes de 16:00 a 21:00 y sábados de
+9:00 a 14:00. Los domingos no hay asesorías. El asistente virtual responde
+las 24 horas, todos los días.
+
+## Cómo solicitar una asesoría
+
+Por WhatsApp escribe ASESORIA y el asistente te pedirá paso a paso tu
+nombre, el tema (Python, JavaScript, HTML y CSS, SQL, Java, C++, Git o
+FastAPI) y el día y horario que prefieres. Un tutor confirma la asesoría
+por WhatsApp. Para cancelar avisa con al menos 12 horas de anticipación.
+
+## Contacto y pagos
+
+WhatsApp de atención: 492 555 0101. Correo: hola@codeaipro.dev. Las
+asesorías se pagan por transferencia SPEI o con tarjeta de débito o
+crédito antes de la sesión.

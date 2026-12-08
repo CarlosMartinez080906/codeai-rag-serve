@@ -1,0 +1,52 @@
+# Buenas prácticas, Git y seguridad — CodeAI Pro
+
+## Git básico
+
+git init crea un repositorio. git add archivo prepara cambios y git commit
+-m "mensaje" los guarda. git status muestra qué cambió y git log el
+historial. git push sube los commits a GitHub y git pull baja los cambios
+de otros. Para trabajar una función nueva crea una rama con
+git switch -c nombre-rama.
+
+## Buenos mensajes de commit
+
+Un commit debe hacer un solo cambio y su mensaje debe decir qué hace en
+imperativo y en pocas palabras, por ejemplo "Agrega validación de correo
+en el registro". Evita mensajes como "cambios" o "arreglos".
+
+## Archivo .gitignore
+
+.gitignore lista lo que Git no debe subir: entornos virtuales (.venv),
+carpetas __pycache__ y node_modules, archivos .env con claves, bases de
+datos locales y archivos del sistema. Si ya subiste un archivo por error,
+quítalo del repositorio con git rm --cached archivo.
+
+## Claves de API y secretos
+
+Nunca pongas claves de API, contraseñas ni tokens dentro del código ni los
+subas a GitHub. Guárdalos en variables de entorno o en un archivo .env que
+esté en .gitignore, y léelos con os.environ en Python o process.env en
+Node. Si una clave se publicó por error, revócala de inmediato en el panel
+del proveedor y genera una nueva: borrar el commit no basta.
+
+## Seguridad: inyección SQL
+
+Nunca armes consultas SQL pegando texto del usuario, como
+"SELECT * FROM usuarios WHERE nombre = '" + nombre + "'". Usa consultas
+parametrizadas: cursor.execute("SELECT * FROM usuarios WHERE nombre = ?",
+(nombre,)). Así la base de datos trata el dato como valor y no como código.
+
+## Código limpio
+
+Funciones cortas que hacen una sola cosa, nombres descriptivos, sin
+números mágicos (usa constantes con nombre) y comentarios solo donde
+explican el porqué. Antes de optimizar, mide: optimiza la parte que de
+verdad es lenta.
+
+## Límites del asistente
+
+CodeAI Pro no ayuda a crear malware, keyloggers, ransomware, programas
+para robar contraseñas o cuentas, ataques de denegación de servicio ni
+phishing. Tampoco hace exámenes ni tareas evaluadas en lugar del
+estudiante: explica para que aprendas. Si pegas una clave de API en el
+chat, el asistente no la envía al modelo y te recomienda revocarla.
